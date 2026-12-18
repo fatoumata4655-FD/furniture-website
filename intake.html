@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact us - Intake Form</title>
+    <style>
+      /* 
+        Body styles:
+        light gray background (#f5f5f5)
+        clean sans-serif font (Arial)
+        removes default margin
+        */
+      body {
+        background-color: #f5f5f5;
+        font-family: Arial, sans-serif;
+        margin: 0;
+      }
+
+      /*
+        Header section styling:
+        blue background (#3b82f6)
+        generous padding for breathing room
+        content centered horizontally
+        */
+      header {
+        background-color: #3b82f6;
+        padding: 30px;
+        text-align: center;
+      }
+
+      /*
+        main heading (h1) inside the header:
+        removes default margin
+        Large, readable font size
+        White text for contrast on blue background
+        */
+      header h1 {
+        margin: 0;
+        font-size: 36px;
+        color: #fff;
+      }
+
+      /*
+        Main content container:
+        max width of 800px keeps content readable on large screens
+        centered using margin: auto
+        white background creates a "card" effect
+        subtle shadow adds depth
+        rounded corners for modern look
+        */
+      main {
+        max-width: 800px;
+        margin: 40px auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      /*
+        form heading (h2)
+        centered for visual balance
+        bottom margin creates space before the form fields
+        */
+      h2 {
+        text-align: center;
+        margin: bottom 20px;
+      }
+
+      /*
+        label styling:
+        display: block makes each label appear on its own line
+        font-weight: bold improves readability
+        margin-top adds spacing between fields
+        */
+      label {
+        display: block;
+        font-weight: bold;
+        margin-top: 15px;
+      }
+
+      /*
+      Input field styling:
+      width: 99% makes input fill the container slightly
+      good padding for confortable typing
+      light border and rounded corner for clean appearance
+      larger font size improves usability
+      */
+      input{
+        width: 99%;
+        padding: 12px;
+        margin-top: 6px;
+        border: 1px solid #8ac221;
+        font-size: 16px
+      }
+
+      /*
+      submit button styling:
+      full width to match from fields
+      blue background matching the header
+      rounded pill shape (20px border-radius)
+      bold text for emphasis
+      transition property enables smooth hover animation
+      */
+      button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 14px;
+        background-color: #3b82d6;
+        color: #ffffff;
+        border: none;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.25s ease;
+      }
+
+
+      /*
+      button hover effect:
+      translateY(-3px) makes the button appear to lift up
+      adds a stronger shadow on hover
+      creates a nice interactive feel
+      */
+      button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+      }
+
+      /* 
+      back link styling:
+      display: block puts it on its own line
+      centered text
+      blue color matching the theme
+      bold for visibility
+      text-decoration: none removes the underline
+      */
+      .back-link {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+        color: #3b82f6;
+        font-weight: bold;
+        text-decoration:none;
+      }
+
+      /*
+      footer styling:
+      light gray background
+      centered text
+      smaller font size for secondary information
+      */
+      footer {
+        background-color: #e5e7eb;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+    page header section
+    contains themain title for the page.
+    -->
+    <header>
+        <h1>contact us</h1>
+    </header>
+
+    <!--
+    main content area.
+    this is the primary content container on the page.
+-->
+    <main>
+        <h2>intake form></h2>
+
+        <!--
+        form element.
+        method="post" is appropriate for sending form data to a server.
+        action="#" is a placehold - in a real project this would point to a backend script or API endpoint (action="/submit-form").
+    -->
+        <form action="#" method="post"
+
+        <--
+            first name field
+            the "for" attribute on the label must match the "id" on the inout.
+            this is important for accessinility (screen reader) and usability
+            (clicking the label focuses the inout).
+        -->
+        <label for="first name"> first name</label>
+        <input type="text" id="first name" name="first name" placehold="john" required>
+
+        <!-- last name field-->
+         <label for="lastname">last name</label>
+         <input type="text" id="lastname" name="lastname" placeholder="doe"required>
+
+         <--
+            email field
+            using type="email" enables browser validation and bring up 
+            the correct keyboard on mobile devices.
+         -->
+<label for="email">email address</label>
+<input type="email" id="email" name="email" placeholder="doe@exmaple.com"required>
+
+<!--
+    phone number field
+    type="tel" is the semantically correct type for phone numbers
+    it also triggers the numeric keyboard on mobile devices
+-->
+<label for="phone">phone number</label>
+         <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567"required>
+<!--
+    city field
+-->
+<label for="city">city</label>
+         <input type="text" id="city" name="Oklahoma city" placeholder="doe"required>
+
+<!--
+         state field
+         maxlengh="2" limits input to two characters (good for state abbreviations)
+        -->
+         <label for="state">state</label>
+         <input type="text" id="state" name="state" placeholder="ok" maximum="2"required
+
+         <!--
+            submit button.
+            type="submit" tells the browser this button should submit the form.
+         -->
+         <button type="submit">submit</button>
+        </form>
+
+        <!--
+        back to home link
+        using a semantic <a> tag with descriptive text.
+            the &larr; creates a left arrow symbol.
+            -->
+            <a href="index.html" class="back-link"&larr; back to home</a>
+                </main>
+
+                <footer>
+                    <p>&copy; 2026 vetBoss</p>
+                    </footer>
+                
+         -->
+-->
+    </form>
+    </main>
+</html>
